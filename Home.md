@@ -9,3 +9,5 @@ This repo provides the implementation of both:
 2. The synchronization techniques described in our upcoming [EDBT 2016 paper](http://edbticdt2016.labri.fr/?EDBT16_accepted_papers), which provides serializability for graph processing systems.
 
 All implemented functionality are modular and can be turned on via flags. See the [benchmarking scripts](../tree/master/benchmark/giraph) for how to enable GiraphUC or Giraph async. In particular, the `*-serial.sh` scripts demonstrate enabling GiraphUC or Giraph async in conjunction with the different synchronization techniques.
+
+Note that the "Giraph async" described in our EDBT paper corresponds to GiraphUC, which uses the BAP model, not Giraph async (as described in our VLDB paper), which uses the AP model. The techniques work for both BAP and AP.
