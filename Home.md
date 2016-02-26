@@ -10,4 +10,4 @@ This repo provides the implementation of both:
 
 All implemented functionality are modular and can be turned on via flags. See the [benchmarking scripts](../tree/master/benchmark/giraph) for how to enable GiraphUC or Giraph async. In particular, the `*-serial.sh` scripts demonstrate enabling GiraphUC or Giraph async in conjunction with the different synchronization techniques.
 
-Note that the "Giraph async" described in our EDBT paper corresponds only to GiraphUC, which uses the BAP model. It is not the same as the Giraph async described in our VLDB paper, which uses the AP model. The techniques work for both BAP and AP.
+Note that the "Giraph async" described in our EDBT paper corresponds only to GiraphUC, which uses the BAP model. It is not the same as the Giraph async described in our VLDB paper, which uses the AP model and is less performant. The synchronization techniques work for both BAP and AP.
