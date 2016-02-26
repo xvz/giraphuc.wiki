@@ -1,4 +1,4 @@
-Welcome to the giraphuc wiki!
+Welcome to the giraphuc (and graph-sr) wiki!
 
 This wiki is currently under construction. In the mean time, please see the [graph-processing wiki](https://github.com/xvz/graph-processing/wiki/) for information on how to setup/use EC2 and on the structure of this repo.
 
